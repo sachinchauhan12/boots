@@ -1,4 +1,0 @@
-echo "Hello Sachin Bhai!" > hello.txt
-
-
-sssss
